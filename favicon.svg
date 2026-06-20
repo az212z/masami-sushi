@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="مسامي سوشي">
+  <rect width="64" height="64" rx="14" fill="#1A1714"/>
+  <circle cx="32" cy="29" r="15" fill="#C0392B"/>
+  <circle cx="32" cy="29" r="15" fill="none" stroke="#E8D6C3" stroke-width="1.4" opacity="0.5"/>
+  <path d="M16 49 L48 49" stroke="#E8D6C3" stroke-width="3" stroke-linecap="round"/>
+  <path d="M21 45 L43 41" stroke="#7A8B5A" stroke-width="2.4" stroke-linecap="round"/>
+</svg>
